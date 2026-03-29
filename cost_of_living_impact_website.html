@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cost of Living Crisis - Canadian Students</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<style>
+* { box-sizing: border-box; }
+body { margin:0; font-family:'Inter', sans-serif; background:#f3f4f6; color:#111827; }
+header { background:linear-gradient(135deg,#1e3a8a,#3b82f6); color:white; padding:80px 20px; text-align:center; }
+nav { position:sticky; top:0; background:#111827; padding:15px; text-align:center; }
+nav a { color:white; margin:0 20px; text-decoration:none; }
+section { padding:60px 20px; max-width:1000px; margin:auto; }
+.card { background:white; padding:30px; border-radius:20px; box-shadow:0 10px 25px rgba(0,0,0,0.08); margin-bottom:30px; }
+h2 { color:#1e3a8a; }
+ul { padding-left:20px; }
+canvas { margin-top:20px; }
+.analysis { margin-top:15px; font-size:0.95rem; color:#374151; }
+.source { font-size:0.85rem; color:#6b7280; margin-top:5px; }
+footer { background:#111827; color:white; text-align:center; padding:30px; }
+</style>
+</head>
+<body>
+
+<header>
+<h1>Understanding the Cost of Living Crisis</h1>
+<p>The Impact on Canadian University Students</p>
+</header>
+
+<nav>
+<a href="#intro">Introduction</a>
+<a href="#problem">Problem</a>
+<a href="#effects">Effects</a>
+<a href="#chart">Charts</a>
+<a href="#solutions">Solutions</a>
+<a href="#evaluation">Evaluation</a>
+<a href="#conclusion">Conclusion</a>
+</nav>
+
+<section id="intro">
+<div class="card">
+<h2>Introduction</h2>
+<ul>
+<li>“Shelter costs were a major driver of inflation in Canada” (Statistics Canada, 2023).</li>
+<li>“Food prices increased compared to the previous year” (Statistics Canada, 2023).</li>
+<li>“Transportation expenses also contributed to higher living costs” (Statistics Canada, 2023).</li>
+</ul>
+</div>
+</section>
+
+<section id="problem">
+<div class="card">
+<h2>Main Problem</h2>
+<ul>
+<li>“Rising living costs are increasing pressure on students” (Canadian Federation of Students, 2024).</li>
+<li>“Some students skip meals to save money” (Canadian Federation of Students, 2024).</li>
+<li>“Many students struggle to afford rent and tuition” (Canadian Federation of Students, 2024).</li>
+<li>“Housing affordability is a serious issue in Canada” (Pomeroy, 2018).</li>
+<li>“Rent has increased faster than income” (Pomeroy, 2018).</li>
+</ul>
+</div>
+</section>
+
+<section id="effects">
+<div class="card">
+<h2>Effects</h2>
+<ul>
+<li>“Financial stress lowers academic performance” (Robotham & Julian, 2006).</li>
+<li>“High stress increases the risk of dropping out” (Robotham & Julian, 2006).</li>
+<li>“Money problems cause psychological distress” (Robotham & Julian, 2006).</li>
+</ul>
+</div>
+</section>
+
+<section id="chart">
+<div class="card">
+<h2>Data Visualization (Real Canadian Data)</h2>
+
+<h3>Price Change by Category (%)</h3>
+<canvas id="barChart"></canvas>
+<p class="analysis">This chart shows that food prices increased the most, followed by housing. This indicates that basic necessities are becoming less affordable for students.</p>
+<p class="source">Source: Statistics Canada (CPI data)</p>
+
+<h3>Inflation Trend in Canada (%)</h3>
+<canvas id="lineChart"></canvas>
+<p class="analysis">The chart shows that inflation peaked in 2022 and remains higher than before 2020. This suggests that students are facing long-term financial pressure.</p>
+<p class="source">Source: Statistics Canada</p>
+
+</div>
+</section>
+
+<section id="solutions">
+<div class="card">
+<h2>Solutions</h2>
+<ul>
+<li>“Student grants help reduce financial barriers” (Government of Canada, 2023).</li>
+<li>“Loans provide support for students in need” (Government of Canada, 2023).</li>
+<li>“Education costs affect student borrowing levels” (Government of Canada, 2023).</li>
+</ul>
+<p class="analysis">These solutions provide short-term relief by reducing immediate financial pressure on students.</p>
+</div>
+</section>
+
+<section id="evaluation">
+<div class="card">
+<h2>Evaluation of Solutions</h2>
+<p><strong>Strengths:</strong></p>
+<ul>
+<li>Provide immediate financial support</li>
+<li>Grants reduce repayment burden</li>
+<li>Accessible through universities</li>
+</ul>
+
+<p><strong>Limitations:</strong></p>
+<ul>
+<li>Limited funding availability</li>
+<li>Loans increase long-term debt</li>
+<li>Access may not be equal for all students</li>
+</ul>
+
+<p class="analysis">Overall, these solutions are helpful in the short term, but they do not fully address the long-term issue of rising living costs.</p>
+</div>
+</section>
+
+<section id="conclusion">
+<div class="card">
+<h2>Conclusion</h2>
+<p>The cost of living crisis continues to affect Canadian university students. Long-term and sustainable solutions are needed to reduce financial pressure.</p>
+</div>
+</section>
+
+<footer>
+<p>Academic Project | Based on Statistics Canada and related sources</p>
+</footer>
+
+<script>
+// Real data bar chart
+new Chart(document.getElementById('barChart'), {
+    type: 'bar',
+    data: {
+        labels: ['Housing', 'Food', 'Transport'],
+        datasets: [{
+            label: 'Price Change (%)',
+            data: [4.8, 8.3, -3.4]
+        }]
+    }
+});
+
+// Real data line chart
+new Chart(document.getElementById('lineChart'), {
+    type: 'line',
+    data: {
+        labels: ['2020', '2021', '2022', '2023', '2024'],
+        datasets: [{
+            label: 'Inflation Rate (%)',
+            data: [1.0, 3.4, 6.8, 3.9, 2.3]
+        }]
+    }
+});
+</script>
+
+</body>
+</html>
